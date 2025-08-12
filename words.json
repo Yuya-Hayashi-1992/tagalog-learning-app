@@ -1,0 +1,92 @@
+[
+  {
+    "tagalog": "Kumusta",
+    "pronunciation": "クムスタ",
+    "japanese": "元気？",
+    "category": "greetings"
+  },
+  {
+    "tagalog": "Mabuti",
+    "pronunciation": "マブティ",
+    "japanese": "元気です",
+    "category": "greetings"
+  },
+  {
+    "tagalog": "Salamat",
+    "pronunciation": "サラマト",
+    "japanese": "ありがとう",
+    "category": "greetings"
+  },
+  {
+    "tagalog": "Walang anuman",
+    "pronunciation": "ワラン・アヌマン",
+    "japanese": "どういたしまして",
+    "category": "greetings"
+  },
+  {
+    "tagalog": "Paalam",
+    "pronunciation": "パアラム",
+    "japanese": "さようなら",
+    "category": "greetings"
+  },
+  {
+    "tagalog": "Magandang umaga",
+    "pronunciation": "マガンダン・ウマガ",
+    "japanese": "おはよう",
+    "category": "greetings"
+  },
+  {
+    "tagalog": "Magandang hapon",
+    "pronunciation": "マガンダン・ハポン",
+    "japanese": "こんにちは",
+    "category": "greetings"
+  },
+  {
+    "tagalog": "Magandang gabi",
+    "pronunciation": "マガンダン・ガビ",
+    "japanese": "こんばんは",
+    "category": "greetings"
+  },
+  {
+    "tagalog": "Paumanhin",
+    "pronunciation": "パウマンヒン",
+    "japanese": "すみません",
+    "category": "greetings"
+  },
+  {
+    "tagalog": "Pasensya na",
+    "pronunciation": "パセンシャ・ナ",
+    "japanese": "失礼します",
+    "category": "greetings"
+  },
+  {
+    "tagalog": "Pamilya",
+    "pronunciation": "パミリャ",
+    "japanese": "家族",
+    "category": "family"
+  },
+  {
+    "tagalog": "Nanay",
+    "pronunciation": "ナナイ",
+    "japanese": "お母さん",
+    "category": "family"
+  },
+  {
+    "tagalog": "Tatay",
+    "pronunciation": "タタイ",
+    "japanese": "お父さん",
+    "category": "family"
+  },
+  {
+    "tagalog": "Anak",
+    "pronunciation": "アナク",
+    "japanese": "子供",
+    "category": "family"
+  },
+  {
+    "tagalog": "Kuya",
+    "pronunciation": "クヤ",
+    "japanese": "お兄さん",
+    "category": "family"
+  }
+]
