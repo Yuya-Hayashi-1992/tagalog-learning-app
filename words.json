@@ -88,5 +88,2189 @@
     "pronunciation": "クヤ",
     "japanese": "お兄さん",
     "category": "family"
+  },
+  {
+    "tagalog": "Ate",
+    "pronunciation": "アテ",
+    "japanese": "お姉さん",
+    "category": "family"
+  },
+  {
+    "tagalog": "Bunso",
+    "pronunciation": "ブンソ",
+    "japanese": "末っ子",
+    "category": "family"
+  },
+  {
+    "tagalog": "Lolo",
+    "pronunciation": "ロロ",
+    "japanese": "おじいさん",
+    "category": "family"
+  },
+  {
+    "tagalog": "Lola",
+    "pronunciation": "ロラ",
+    "japanese": "おばあさん",
+    "category": "family"
+  },
+  {
+    "tagalog": "Tito",
+    "pronunciation": "ティト",
+    "japanese": "おじさん",
+    "category": "family"
+  },
+  {
+    "tagalog": "Tita",
+    "pronunciation": "ティタ",
+    "japanese": "おばさん",
+    "category": "family"
+  },
+  {
+    "tagalog": "Pinsan",
+    "pronunciation": "ピンサン",
+    "japanese": "いとこ",
+    "category": "family"
+  },
+  {
+    "tagalog": "Asawa",
+    "pronunciation": "アサワ",
+    "japanese": "配偶者",
+    "category": "family"
+  },
+  {
+    "tagalog": "Kapatid",
+    "pronunciation": "カパティッド",
+    "japanese": "兄弟姉妹",
+    "category": "family"
+  },
+  {
+    "tagalog": "Pagkain",
+    "pronunciation": "パグカイン",
+    "japanese": "食べ物",
+    "category": "food"
+  },
+  {
+    "tagalog": "Tubig",
+    "pronunciation": "トゥビグ",
+    "japanese": "水",
+    "category": "food"
+  },
+  {
+    "tagalog": "Kanin",
+    "pronunciation": "カニン",
+    "japanese": "ご飯",
+    "category": "food"
+  },
+  {
+    "tagalog": "Isda",
+    "pronunciation": "イスダ",
+    "japanese": "魚",
+    "category": "food"
+  },
+  {
+    "tagalog": "Manok",
+    "pronunciation": "マノク",
+    "japanese": "鶏肉",
+    "category": "food"
+  },
+  {
+    "tagalog": "Karne",
+    "pronunciation": "カルネ",
+    "japanese": "肉",
+    "category": "food"
+  },
+  {
+    "tagalog": "Gulay",
+    "pronunciation": "グライ",
+    "japanese": "野菜",
+    "category": "food"
+  },
+  {
+    "tagalog": "Prutas",
+    "pronunciation": "プルタス",
+    "japanese": "果物",
+    "category": "food"
+  },
+  {
+    "tagalog": "Tinapay",
+    "pronunciation": "ティナパイ",
+    "japanese": "パン",
+    "category": "food"
+  },
+  {
+    "tagalog": "Gatas",
+    "pronunciation": "ガタス",
+    "japanese": "牛乳",
+    "category": "food"
+  },
+  {
+    "tagalog": "Kape",
+    "pronunciation": "カペ",
+    "japanese": "コーヒー",
+    "category": "food"
+  },
+  {
+    "tagalog": "Tsaa",
+    "pronunciation": "チャア",
+    "japanese": "お茶",
+    "category": "food"
+  },
+  {
+    "tagalog": "Asukal",
+    "pronunciation": "アスカル",
+    "japanese": "砂糖",
+    "category": "food"
+  },
+  {
+    "tagalog": "Asin",
+    "pronunciation": "アシン",
+    "japanese": "塩",
+    "category": "food"
+  },
+  {
+    "tagalog": "Mantika",
+    "pronunciation": "マンティカ",
+    "japanese": "油",
+    "category": "food"
+  },
+  {
+    "tagalog": "Itlog",
+    "pronunciation": "イトログ",
+    "japanese": "卵",
+    "category": "food"
+  },
+  {
+    "tagalog": "Saging",
+    "pronunciation": "サギン",
+    "japanese": "バナナ",
+    "category": "food"
+  },
+  {
+    "tagalog": "Mansanas",
+    "pronunciation": "マンサナス",
+    "japanese": "りんご",
+    "category": "food"
+  },
+  {
+    "tagalog": "Ubas",
+    "pronunciation": "ウバス",
+    "japanese": "ぶどう",
+    "category": "food"
+  },
+  {
+    "tagalog": "Mangga",
+    "pronunciation": "マンガ",
+    "japanese": "マンゴー",
+    "category": "food"
+  },
+  {
+    "tagalog": "Adobo",
+    "pronunciation": "アドボ",
+    "japanese": "アドボ",
+    "category": "food"
+  },
+  {
+    "tagalog": "Sinigang",
+    "pronunciation": "シニガン",
+    "japanese": "シニガン",
+    "category": "food"
+  },
+  {
+    "tagalog": "Lumpia",
+    "pronunciation": "ルンピア",
+    "japanese": "春巻き",
+    "category": "food"
+  },
+  {
+    "tagalog": "Lechon",
+    "pronunciation": "レチョン",
+    "japanese": "豚の丸焼き",
+    "category": "food"
+  },
+  {
+    "tagalog": "Pancit",
+    "pronunciation": "パンシット",
+    "japanese": "焼きそば",
+    "category": "food"
+  },
+  {
+    "tagalog": "Halo-halo",
+    "pronunciation": "ハロハロ",
+    "japanese": "ハロハロ",
+    "category": "food"
+  },
+  {
+    "tagalog": "Balut",
+    "pronunciation": "バルット",
+    "japanese": "バルット",
+    "category": "food"
+  },
+  {
+    "tagalog": "Taho",
+    "pronunciation": "タホ",
+    "japanese": "タホ",
+    "category": "food"
+  },
+  {
+    "tagalog": "Buko pie",
+    "pronunciation": "ブコ・パイ",
+    "japanese": "ココナッツパイ",
+    "category": "food"
+  },
+  {
+    "tagalog": "Leche flan",
+    "pronunciation": "レチェ・フラン",
+    "japanese": "レチェフラン",
+    "category": "food"
+  },
+  {
+    "tagalog": "Turon",
+    "pronunciation": "トゥロン",
+    "japanese": "トゥロン",
+    "category": "food"
+  },
+  {
+    "tagalog": "Bibingka",
+    "pronunciation": "ビビンカ",
+    "japanese": "ビビンカ",
+    "category": "food"
+  },
+  {
+    "tagalog": "Buko",
+    "pronunciation": "ブコ",
+    "japanese": "ココナッツ",
+    "category": "food"
+  },
+  {
+    "tagalog": "Durian",
+    "pronunciation": "ドゥリアン",
+    "japanese": "ドリアン",
+    "category": "food"
+  },
+  {
+    "tagalog": "Rambutan",
+    "pronunciation": "ランブタン",
+    "japanese": "ランブータン",
+    "category": "food"
+  },
+  {
+    "tagalog": "Lanzones",
+    "pronunciation": "ランゾネス",
+    "japanese": "ランゾネス",
+    "category": "food"
+  },
+  {
+    "tagalog": "Mais",
+    "pronunciation": "マイス",
+    "japanese": "トウモロコシ",
+    "category": "food"
+  },
+  {
+    "tagalog": "Kamote",
+    "pronunciation": "カモテ",
+    "japanese": "さつまいも",
+    "category": "food"
+  },
+  {
+    "tagalog": "Kamatis",
+    "pronunciation": "カマティス",
+    "japanese": "トマト",
+    "category": "food"
+  },
+  {
+    "tagalog": "Sibuyas",
+    "pronunciation": "シブヤス",
+    "japanese": "玉ねぎ",
+    "category": "food"
+  },
+  {
+    "tagalog": "Sili",
+    "pronunciation": "シリ",
+    "japanese": "唐辛子",
+    "category": "food"
+  },
+  {
+    "tagalog": "Kangkong",
+    "pronunciation": "カンコン",
+    "japanese": "空心菜",
+    "category": "food"
+  },
+  {
+    "tagalog": "Talong",
+    "pronunciation": "タロン",
+    "japanese": "ナス",
+    "category": "food"
+  },
+  {
+    "tagalog": "Kalabasa",
+    "pronunciation": "カラバサ",
+    "japanese": "かぼちゃ",
+    "category": "food"
+  },
+  {
+    "tagalog": "Patatas",
+    "pronunciation": "パタタス",
+    "japanese": "じゃがいも",
+    "category": "food"
+  },
+  {
+    "tagalog": "Toyo",
+    "pronunciation": "トヨ",
+    "japanese": "醤油",
+    "category": "food"
+  },
+  {
+    "tagalog": "Suka",
+    "pronunciation": "スカ",
+    "japanese": "酢",
+    "category": "food"
+  },
+  {
+    "tagalog": "Patis",
+    "pronunciation": "パティス",
+    "japanese": "魚醤",
+    "category": "food"
+  },
+  {
+    "tagalog": "Bagoong",
+    "pronunciation": "バゴオン",
+    "japanese": "塩辛",
+    "category": "food"
+  },
+  {
+    "tagalog": "Paminta",
+    "pronunciation": "パミンタ",
+    "japanese": "胡椒",
+    "category": "food"
+  },
+  {
+    "tagalog": "Bawang",
+    "pronunciation": "バワン",
+    "japanese": "にんにく",
+    "category": "food"
+  },
+  {
+    "tagalog": "Luya",
+    "pronunciation": "ルヤ",
+    "japanese": "しょうが",
+    "category": "food"
+  },
+  {
+    "tagalog": "Dahon ng laurel",
+    "pronunciation": "ダホン・ナン・ラウレル",
+    "japanese": "ローリエ",
+    "category": "food"
+  },
+  {
+    "tagalog": "Karot",
+    "pronunciation": "カロット",
+    "japanese": "にんじん",
+    "category": "food"
+  },
+  {
+    "tagalog": "Repolyo",
+    "pronunciation": "レポリョ",
+    "japanese": "キャベツ",
+    "category": "food"
+  },
+  {
+    "tagalog": "Letsugas",
+    "pronunciation": "レツガス",
+    "japanese": "レタス",
+    "category": "food"
+  },
+  {
+    "tagalog": "Pipino",
+    "pronunciation": "ピピノ",
+    "japanese": "きゅうり",
+    "category": "food"
+  },
+  {
+    "tagalog": "Labanos",
+    "pronunciation": "ラバノス",
+    "japanese": "大根",
+    "category": "food"
+  },
+  {
+    "tagalog": "Sitaw",
+    "pronunciation": "シタウ",
+    "japanese": "いんげん",
+    "category": "food"
+  },
+  {
+    "tagalog": "Okra",
+    "pronunciation": "オクラ",
+    "japanese": "オクラ",
+    "category": "food"
+  },
+  {
+    "tagalog": "Malunggay",
+    "pronunciation": "マルンガイ",
+    "japanese": "モリンガ",
+    "category": "food"
+  },
+  {
+    "tagalog": "Pechay",
+    "pronunciation": "ペチャイ",
+    "japanese": "チンゲン菜",
+    "category": "food"
+  },
+  {
+    "tagalog": "Mustasa",
+    "pronunciation": "ムスタサ",
+    "japanese": "からし菜",
+    "category": "food"
+  },
+  {
+    "tagalog": "Alugbati",
+    "pronunciation": "アルグバティ",
+    "japanese": "ツルムラサキ",
+    "category": "food"
+  },
+  {
+    "tagalog": "Ampalaya",
+    "pronunciation": "アンパラヤ",
+    "japanese": "ゴーヤ",
+    "category": "food"
+  },
+  {
+    "tagalog": "Upo",
+    "pronunciation": "ウポ",
+    "japanese": "ユウガオ",
+    "category": "food"
+  },
+  {
+    "tagalog": "Patani",
+    "pronunciation": "パタニ",
+    "japanese": "ライマメ",
+    "category": "food"
+  },
+  {
+    "tagalog": "Monggo",
+    "pronunciation": "モンゴ",
+    "japanese": "緑豆",
+    "category": "food"
+  },
+  {
+    "tagalog": "Togue",
+    "pronunciation": "トゲ",
+    "japanese": "もやし",
+    "category": "food"
+  },
+  {
+    "tagalog": "Kintsay",
+    "pronunciation": "キンツァイ",
+    "japanese": "セロリ",
+    "category": "food"
+  },
+  {
+    "tagalog": "Champorado",
+    "pronunciation": "チャンポラド",
+    "japanese": "チョコ粥",
+    "category": "food"
+  },
+  {
+    "tagalog": "Arroz caldo",
+    "pronunciation": "アロス・カルド",
+    "japanese": "鶏粥",
+    "category": "food"
+  },
+  {
+    "tagalog": "Goto",
+    "pronunciation": "ゴト",
+    "japanese": "もつ粥",
+    "category": "food"
+  },
+  {
+    "tagalog": "Oras",
+    "pronunciation": "オラス",
+    "japanese": "時間",
+    "category": "time"
+  },
+  {
+    "tagalog": "Araw",
+    "pronunciation": "アラウ",
+    "japanese": "日",
+    "category": "time"
+  },
+  {
+    "tagalog": "Linggo",
+    "pronunciation": "リンゴ",
+    "japanese": "週",
+    "category": "time"
+  },
+  {
+    "tagalog": "Buwan",
+    "pronunciation": "ブワン",
+    "japanese": "月",
+    "category": "time"
+  },
+  {
+    "tagalog": "Taon",
+    "pronunciation": "タオン",
+    "japanese": "年",
+    "category": "time"
+  },
+  {
+    "tagalog": "Ngayon",
+    "pronunciation": "ンガヨン",
+    "japanese": "今",
+    "category": "time"
+  },
+  {
+    "tagalog": "Kahapon",
+    "pronunciation": "カハポン",
+    "japanese": "昨日",
+    "category": "time"
+  },
+  {
+    "tagalog": "Bukas",
+    "pronunciation": "ブカス",
+    "japanese": "明日",
+    "category": "time"
+  },
+  {
+    "tagalog": "Umaga",
+    "pronunciation": "ウマガ",
+    "japanese": "朝",
+    "category": "time"
+  },
+  {
+    "tagalog": "Tanghali",
+    "pronunciation": "タンガリ",
+    "japanese": "昼",
+    "category": "time"
+  },
+  {
+    "tagalog": "Hapon",
+    "pronunciation": "ハポン",
+    "japanese": "午後",
+    "category": "time"
+  },
+  {
+    "tagalog": "Gabi",
+    "pronunciation": "ガビ",
+    "japanese": "夜",
+    "category": "time"
+  },
+  {
+    "tagalog": "Madaling araw",
+    "pronunciation": "マダリン・アラウ",
+    "japanese": "明け方",
+    "category": "time"
+  },
+  {
+    "tagalog": "Hating gabi",
+    "pronunciation": "ハティン・ガビ",
+    "japanese": "真夜中",
+    "category": "time"
+  },
+  {
+    "tagalog": "Tanghaling-tapat",
+    "pronunciation": "タンガリン・タパット",
+    "japanese": "正午",
+    "category": "time"
+  },
+  {
+    "tagalog": "Haponin",
+    "pronunciation": "ハポニン",
+    "japanese": "午後遅く",
+    "category": "time"
+  },
+  {
+    "tagalog": "Takipsilim",
+    "pronunciation": "タキプシリム",
+    "japanese": "夕暮れ",
+    "category": "time"
+  },
+  {
+    "tagalog": "Isang saglit",
+    "pronunciation": "イサン・サグリット",
+    "japanese": "一瞬",
+    "category": "time"
+  },
+  {
+    "tagalog": "Kalahating oras",
+    "pronunciation": "カラハティン・オラス",
+    "japanese": "30分",
+    "category": "time"
+  },
+  {
+    "tagalog": "Buong araw",
+    "pronunciation": "ブオン・アラウ",
+    "japanese": "一日中",
+    "category": "time"
+  },
+  {
+    "tagalog": "Isa",
+    "pronunciation": "イサ",
+    "japanese": "1",
+    "category": "numbers"
+  },
+  {
+    "tagalog": "Dalawa",
+    "pronunciation": "ダラワ",
+    "japanese": "2",
+    "category": "numbers"
+  },
+  {
+    "tagalog": "Tatlo",
+    "pronunciation": "タトロ",
+    "japanese": "3",
+    "category": "numbers"
+  },
+  {
+    "tagalog": "Apat",
+    "pronunciation": "アパト",
+    "japanese": "4",
+    "category": "numbers"
+  },
+  {
+    "tagalog": "Lima",
+    "pronunciation": "リマ",
+    "japanese": "5",
+    "category": "numbers"
+  },
+  {
+    "tagalog": "Anim",
+    "pronunciation": "アニム",
+    "japanese": "6",
+    "category": "numbers"
+  },
+  {
+    "tagalog": "Pito",
+    "pronunciation": "ピト",
+    "japanese": "7",
+    "category": "numbers"
+  },
+  {
+    "tagalog": "Walo",
+    "pronunciation": "ワロ",
+    "japanese": "8",
+    "category": "numbers"
+  },
+  {
+    "tagalog": "Siyam",
+    "pronunciation": "シヤム",
+    "japanese": "9",
+    "category": "numbers"
+  },
+  {
+    "tagalog": "Sampu",
+    "pronunciation": "サンプ",
+    "japanese": "10",
+    "category": "numbers"
+  },
+  {
+    "tagalog": "Labing-isa",
+    "pronunciation": "ラビン・イサ",
+    "japanese": "11",
+    "category": "numbers"
+  },
+  {
+    "tagalog": "Dalawampu",
+    "pronunciation": "ダラワンプ",
+    "japanese": "20",
+    "category": "numbers"
+  },
+  {
+    "tagalog": "Sandaan",
+    "pronunciation": "サンダアン",
+    "japanese": "100",
+    "category": "numbers"
+  },
+  {
+    "tagalog": "Sanlibo",
+    "pronunciation": "サンリボ",
+    "japanese": "1000",
+    "category": "numbers"
+  },
+  {
+    "tagalog": "Masaya",
+    "pronunciation": "マサヤ",
+    "japanese": "嬉しい",
+    "category": "emotions"
+  },
+  {
+    "tagalog": "Malungkot",
+    "pronunciation": "マルンコット",
+    "japanese": "悲しい",
+    "category": "emotions"
+  },
+  {
+    "tagalog": "Galit",
+    "pronunciation": "ガリット",
+    "japanese": "怒っている",
+    "category": "emotions"
+  },
+  {
+    "tagalog": "Takot",
+    "pronunciation": "タコット",
+    "japanese": "怖い",
+    "category": "emotions"
+  },
+  {
+    "tagalog": "Pagod",
+    "pronunciation": "パゴッド",
+    "japanese": "疲れた",
+    "category": "emotions"
+  },
+  {
+    "tagalog": "Gutom",
+    "pronunciation": "グトム",
+    "japanese": "お腹がすいた",
+    "category": "emotions"
+  },
+  {
+    "tagalog": "Uhaw",
+    "pronunciation": "ウハウ",
+    "japanese": "のどが渇いた",
+    "category": "emotions"
+  },
+  {
+    "tagalog": "Antok",
+    "pronunciation": "アントク",
+    "japanese": "眠い",
+    "category": "emotions"
+  },
+  {
+    "tagalog": "Excited",
+    "pronunciation": "エクサイテッド",
+    "japanese": "興奮している",
+    "category": "emotions"
+  },
+  {
+    "tagalog": "Nervous",
+    "pronunciation": "ナーバス",
+    "japanese": "緊張している",
+    "category": "emotions"
+  },
+  {
+    "tagalog": "Worried",
+    "pronunciation": "ウォリード",
+    "japanese": "心配している",
+    "category": "emotions"
+  },
+  {
+    "tagalog": "Natutuwa",
+    "pronunciation": "ナトゥトゥワ",
+    "japanese": "喜んでいる",
+    "category": "emotions"
+  },
+  {
+    "tagalog": "Nagsisisi",
+    "pronunciation": "ナグシシ",
+    "japanese": "後悔している",
+    "category": "emotions"
+  },
+  {
+    "tagalog": "Nababahala",
+    "pronunciation": "ナババハラ",
+    "japanese": "心配している",
+    "category": "emotions"
+  },
+  {
+    "tagalog": "Nagagalit",
+    "pronunciation": "ナガガリット",
+    "japanese": "怒っている",
+    "category": "emotions"
+  },
+  {
+    "tagalog": "Nalulungkot",
+    "pronunciation": "ナルルンコット",
+    "japanese": "悲しんでいる",
+    "category": "emotions"
+  },
+  {
+    "tagalog": "Natatawa",
+    "pronunciation": "ナタタワ",
+    "japanese": "笑っている",
+    "category": "emotions"
+  },
+  {
+    "tagalog": "Natutulog",
+    "pronunciation": "ナトゥトゥログ",
+    "japanese": "眠っている",
+    "category": "emotions"
+  },
+  {
+    "tagalog": "Nagigising",
+    "pronunciation": "ナギギシン",
+    "japanese": "起きている",
+    "category": "emotions"
+  },
+  {
+    "tagalog": "Naiinip",
+    "pronunciation": "ナイイニップ",
+    "japanese": "イライラしている",
+    "category": "emotions"
+  },
+  {
+    "tagalog": "Nasasabik",
+    "pronunciation": "ナササビク",
+    "japanese": "ワクワクしている",
+    "category": "emotions"
+  },
+  {
+    "tagalog": "Nababagot",
+    "pronunciation": "ナババゴット",
+    "japanese": "退屈している",
+    "category": "emotions"
+  },
+  {
+    "tagalog": "Nagsasaya",
+    "pronunciation": "ナグササヤ",
+    "japanese": "楽しんでいる",
+    "category": "emotions"
+  },
+  {
+    "tagalog": "Nahihirapan",
+    "pronunciation": "ナヒヒラパン",
+    "japanese": "困っている",
+    "category": "emotions"
+  },
+  {
+    "tagalog": "Nagdududa",
+    "pronunciation": "ナグドゥドゥダ",
+    "japanese": "疑っている",
+    "category": "emotions"
+  },
+  {
+    "tagalog": "Nagtitiwala",
+    "pronunciation": "ナグティティワラ",
+    "japanese": "信頼している",
+    "category": "emotions"
+  },
+  {
+    "tagalog": "Busog",
+    "pronunciation": "ブソグ",
+    "japanese": "お腹いっぱい",
+    "category": "emotions"
+  },
+  {
+    "tagalog": "Stressed",
+    "pronunciation": "ストレスド",
+    "japanese": "ストレスを感じている",
+    "category": "emotions"
+  },
+  {
+    "tagalog": "Relaxed",
+    "pronunciation": "リラックスド",
+    "japanese": "リラックスしている",
+    "category": "emotions"
+  },
+  {
+    "tagalog": "Nalilito",
+    "pronunciation": "ナリリト",
+    "japanese": "混乱している",
+    "category": "emotions"
+  },
+  {
+    "tagalog": "Naiinggit",
+    "pronunciation": "ナイインギット",
+    "japanese": "うらやましい",
+    "category": "emotions"
+  },
+  {
+    "tagalog": "Natatakot",
+    "pronunciation": "ナタタコット",
+    "japanese": "恐れている",
+    "category": "emotions"
+  },
+  {
+    "tagalog": "Nahihiya",
+    "pronunciation": "ナヒヒヤ",
+    "japanese": "恥ずかしがっている",
+    "category": "emotions"
+  },
+  {
+    "tagalog": "Namimiss",
+    "pronunciation": "ナミミス",
+    "japanese": "恋しく思っている",
+    "category": "emotions"
+  },
+  {
+    "tagalog": "Kumain",
+    "pronunciation": "クマイン",
+    "japanese": "食べる",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Uminom",
+    "pronunciation": "ウミノム",
+    "japanese": "飲む",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Matulog",
+    "pronunciation": "マトゥログ",
+    "japanese": "寝る",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Gumising",
+    "pronunciation": "グミシン",
+    "japanese": "起きる",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Lumakad",
+    "pronunciation": "ルマカッド",
+    "japanese": "歩く",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Tumakbo",
+    "pronunciation": "トゥマクボ",
+    "japanese": "走る",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Umupo",
+    "pronunciation": "ウムポ",
+    "japanese": "座る",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Tumayo",
+    "pronunciation": "トゥマヨ",
+    "japanese": "立つ",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Magbasa",
+    "pronunciation": "マグバサ",
+    "japanese": "読む",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Magsulat",
+    "pronunciation": "マグスラット",
+    "japanese": "書く",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Manood",
+    "pronunciation": "マノオッド",
+    "japanese": "見る",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Makinig",
+    "pronunciation": "マキニグ",
+    "japanese": "聞く",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Magsalita",
+    "pronunciation": "マグサリタ",
+    "japanese": "話す",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Maghugas",
+    "pronunciation": "マグフガス",
+    "japanese": "洗う",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Maligo",
+    "pronunciation": "マリゴ",
+    "japanese": "お風呂に入る",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Magbihis",
+    "pronunciation": "マグビヒス",
+    "japanese": "着替える",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Pumunta",
+    "pronunciation": "プムンタ",
+    "japanese": "行く",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Bumalik",
+    "pronunciation": "ブマリク",
+    "japanese": "戻る",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Mag-aral",
+    "pronunciation": "マグ・アラル",
+    "japanese": "勉強する",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Magtrabaho",
+    "pronunciation": "マグトラバホ",
+    "japanese": "働く",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Magbayad",
+    "pronunciation": "マグバヤッド",
+    "japanese": "支払う",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Bumili",
+    "pronunciation": "ブミリ",
+    "japanese": "買う",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Magbenta",
+    "pronunciation": "マグベンタ",
+    "japanese": "売る",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Magbukas",
+    "pronunciation": "マグブカス",
+    "japanese": "開ける",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Magsara",
+    "pronunciation": "マグサラ",
+    "japanese": "閉める",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Maghanap",
+    "pronunciation": "マグハナップ",
+    "japanese": "探す",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Mag-ayos",
+    "pronunciation": "マグ・アヨス",
+    "japanese": "整える",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Magdilig",
+    "pronunciation": "マグディリグ",
+    "japanese": "水をやる",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Mag-email",
+    "pronunciation": "マグ・イーメール",
+    "japanese": "メールする",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Mag-text",
+    "pronunciation": "マグ・テクスト",
+    "japanese": "テキストする",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Magsuot",
+    "pronunciation": "マグスオット",
+    "japanese": "着る",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Maghubad",
+    "pronunciation": "マグフバッド",
+    "japanese": "脱ぐ",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Magpunta",
+    "pronunciation": "マグプンタ",
+    "japanese": "行く",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Magbalik",
+    "pronunciation": "マグバリク",
+    "japanese": "帰る",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Mag-order",
+    "pronunciation": "マグ・オーダー",
+    "japanese": "注文する",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Mag-reserve",
+    "pronunciation": "マグ・リザーブ",
+    "japanese": "予約する",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Magtanong",
+    "pronunciation": "マグタノン",
+    "japanese": "質問する",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Magligpit",
+    "pronunciation": "マグリグピット",
+    "japanese": "片付ける",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Maglaba",
+    "pronunciation": "マグラバ",
+    "japanese": "洗濯する",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Mag-iron",
+    "pronunciation": "マグ・アイロン",
+    "japanese": "アイロンをかける",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Magpahinga",
+    "pronunciation": "マグパヒンガ",
+    "japanese": "休む",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Mag-jogging",
+    "pronunciation": "マグ・ジョギング",
+    "japanese": "ジョギングする",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Mag-gym",
+    "pronunciation": "マグ・ジム",
+    "japanese": "ジムに行く",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Mag-shopping",
+    "pronunciation": "マグ・ショッピング",
+    "japanese": "買い物する",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Mag-withdraw",
+    "pronunciation": "マグ・ウィズドロー",
+    "japanese": "お金を引き出す",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Mag-deposit",
+    "pronunciation": "マグ・デポジット",
+    "japanese": "預金する",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Magpakita",
+    "pronunciation": "マグパキタ",
+    "japanese": "見せる",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Magkwento",
+    "pronunciation": "マグクエント",
+    "japanese": "話をする",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Mag-selfie",
+    "pronunciation": "マグ・セルフィー",
+    "japanese": "自撮りする",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Mag-check",
+    "pronunciation": "マグ・チェック",
+    "japanese": "確認する",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Magbigay",
+    "pronunciation": "マグビガイ",
+    "japanese": "与える",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Mag-share",
+    "pronunciation": "マグ・シェア",
+    "japanese": "シェアする",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Mag-like",
+    "pronunciation": "マグ・ライク",
+    "japanese": "いいねする",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Mag-comment",
+    "pronunciation": "マグ・コメント",
+    "japanese": "コメントする",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Mag-follow",
+    "pronunciation": "マグ・フォロー",
+    "japanese": "フォローする",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Sumama",
+    "pronunciation": "スママ",
+    "japanese": "ついていく",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Sumunod",
+    "pronunciation": "スヌノッド",
+    "japanese": "従う",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Umuna",
+    "pronunciation": "ウムナ",
+    "japanese": "先に行く",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Maghanda",
+    "pronunciation": "マグハンダ",
+    "japanese": "準備する",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Magbago",
+    "pronunciation": "マグバゴ",
+    "japanese": "変わる",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Mag-improve",
+    "pronunciation": "マグ・インプルーブ",
+    "japanese": "改善する",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Mag-practice",
+    "pronunciation": "マグ・プラクティス",
+    "japanese": "練習する",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Magturo",
+    "pronunciation": "マグトゥロ",
+    "japanese": "教える",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Matuto",
+    "pronunciation": "マトゥト",
+    "japanese": "学ぶ",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Magpatawad",
+    "pronunciation": "マグパタワッド",
+    "japanese": "許す",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Humingi",
+    "pronunciation": "ヒミンギ",
+    "japanese": "頼む",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Magdusa",
+    "pronunciation": "マグドゥサ",
+    "japanese": "苦しむ",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Magtiis",
+    "pronunciation": "マグティース",
+    "japanese": "我慢する",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Magpasya",
+    "pronunciation": "マグパシャ",
+    "japanese": "決断する",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Magdesisyon",
+    "pronunciation": "マグデシシヨン",
+    "japanese": "決定する",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Magtampo",
+    "pronunciation": "マグタンポ",
+    "japanese": "すねる",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Magalit",
+    "pronunciation": "マガリット",
+    "japanese": "怒る",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Magwalis",
+    "pronunciation": "マグワリス",
+    "japanese": "掃く",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Magpunas",
+    "pronunciation": "マグプナス",
+    "japanese": "拭く",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Magbantay",
+    "pronunciation": "マグバンタイ",
+    "japanese": "見張る",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Mag-aalaga",
+    "pronunciation": "マグ・アアラガ",
+    "japanese": "世話をする",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Magpatol",
+    "pronunciation": "マグパトル",
+    "japanese": "切る",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Magtahi",
+    "pronunciation": "マグタヒ",
+    "japanese": "縫う",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Magpinta",
+    "pronunciation": "マグピンタ",
+    "japanese": "塗る",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Mag-install",
+    "pronunciation": "マグ・インストール",
+    "japanese": "インストールする",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Mag-delete",
+    "pronunciation": "マグ・デリート",
+    "japanese": "削除する",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Mag-save",
+    "pronunciation": "マグ・セーブ",
+    "japanese": "保存する",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Mag-copy",
+    "pronunciation": "マグ・コピー",
+    "japanese": "コピーする",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Mag-paste",
+    "pronunciation": "マグ・ペースト",
+    "japanese": "貼り付ける",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Makakuha",
+    "pronunciation": "マカクハ",
+    "japanese": "得る・取る",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Mawala",
+    "pronunciation": "マワラ",
+    "japanese": "なくなる",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Magkaroon",
+    "pronunciation": "マグカロン",
+    "japanese": "持つ・得る",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Maging",
+    "pronunciation": "マギン",
+    "japanese": "なる",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Mangyari",
+    "pronunciation": "マンギャリ",
+    "japanese": "起こる",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Maghiwalay",
+    "pronunciation": "マグヒワライ",
+    "japanese": "別れる",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Magkakaibigan",
+    "pronunciation": "マグカカイビガン",
+    "japanese": "友達になる",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Makipag-usap",
+    "pronunciation": "マキパグ・ウサップ",
+    "japanese": "話し合う",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Makipaglaro",
+    "pronunciation": "マキパグラロ",
+    "japanese": "一緒に遊ぶ",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Makipagkita",
+    "pronunciation": "マキパグキタ",
+    "japanese": "会う約束をする",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Magmadali",
+    "pronunciation": "マグマダリ",
+    "japanese": "急ぐ",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Maghintay",
+    "pronunciation": "マグヒンタイ",
+    "japanese": "待つ",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Magtago",
+    "pronunciation": "マグタゴ",
+    "japanese": "隠れる",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Tumanggap",
+    "pronunciation": "トゥマンガップ",
+    "japanese": "受け取る",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Manghiram",
+    "pronunciation": "マンヒラム",
+    "japanese": "借りる",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Magpahiram",
+    "pronunciation": "マグパヒラム",
+    "japanese": "貸す",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Magtipon",
+    "pronunciation": "マグティポン",
+    "japanese": "集める",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Magkapit",
+    "pronunciation": "マグカピット",
+    "japanese": "つかまる",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Magbitaw",
+    "pronunciation": "マグビタウ",
+    "japanese": "放す",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Magbuhat",
+    "pronunciation": "マグブハット",
+    "japanese": "持ち上げる",
+    "category": "actions"
+  },
+  {
+    "tagalog": "Bahay",
+    "pronunciation": "バハイ",
+    "japanese": "家",
+    "category": "places"
+  },
+  {
+    "tagalog": "Paaralan",
+    "pronunciation": "パアララン",
+    "japanese": "学校",
+    "category": "places"
+  },
+  {
+    "tagalog": "Ospital",
+    "pronunciation": "オスピタル",
+    "japanese": "病院",
+    "category": "places"
+  },
+  {
+    "tagalog": "Tindahan",
+    "pronunciation": "ティンダハン",
+    "japanese": "お店",
+    "category": "places"
+  },
+  {
+    "tagalog": "Palengke",
+    "pronunciation": "パレンケ",
+    "japanese": "市場",
+    "category": "places"
+  },
+  {
+    "tagalog": "Simbahan",
+    "pronunciation": "シンバハン",
+    "japanese": "教会",
+    "category": "places"
+  },
+  {
+    "tagalog": "Parke",
+    "pronunciation": "パルケ",
+    "japanese": "公園",
+    "category": "places"
+  },
+  {
+    "tagalog": "Beach",
+    "pronunciation": "ビーチ",
+    "japanese": "海岸",
+    "category": "places"
+  },
+  {
+    "tagalog": "Bundok",
+    "pronunciation": "ブンドク",
+    "japanese": "山",
+    "category": "places"
+  },
+  {
+    "tagalog": "Ilog",
+    "pronunciation": "イログ",
+    "japanese": "川",
+    "category": "places"
+  },
+  {
+    "tagalog": "Dagat",
+    "pronunciation": "ダガット",
+    "japanese": "海",
+    "category": "places"
+  },
+  {
+    "tagalog": "Lungsod",
+    "pronunciation": "ルンソッド",
+    "japanese": "都市",
+    "category": "places"
+  },
+  {
+    "tagalog": "Bayan",
+    "pronunciation": "バヤン",
+    "japanese": "町",
+    "category": "places"
+  },
+  {
+    "tagalog": "Airport",
+    "pronunciation": "エアポート",
+    "japanese": "空港",
+    "category": "places"
+  },
+  {
+    "tagalog": "Restaurant",
+    "pronunciation": "レストラン",
+    "japanese": "レストラン",
+    "category": "places"
+  },
+  {
+    "tagalog": "Hotel",
+    "pronunciation": "ホテル",
+    "japanese": "ホテル",
+    "category": "places"
+  },
+  {
+    "tagalog": "Mall",
+    "pronunciation": "モール",
+    "japanese": "モール",
+    "category": "places"
+  },
+  {
+    "tagalog": "Bank",
+    "pronunciation": "バンク",
+    "japanese": "銀行",
+    "category": "places"
+  },
+  {
+    "tagalog": "Post office",
+    "pronunciation": "ポスト・オフィス",
+    "japanese": "郵便局",
+    "category": "places"
+  },
+  {
+    "tagalog": "Pharmacy",
+    "pronunciation": "ファーマシー",
+    "japanese": "薬局",
+    "category": "places"
+  },
+  {
+    "tagalog": "Grocery",
+    "pronunciation": "グロサリー",
+    "japanese": "食料品店",
+    "category": "places"
+  },
+  {
+    "tagalog": "Bakery",
+    "pronunciation": "ベーカリー",
+    "japanese": "パン屋",
+    "category": "places"
+  },
+  {
+    "tagalog": "Sala",
+    "pronunciation": "サラ",
+    "japanese": "リビング",
+    "category": "places"
+  },
+  {
+    "tagalog": "Kusina",
+    "pronunciation": "クシナ",
+    "japanese": "キッチン",
+    "category": "places"
+  },
+  {
+    "tagalog": "Silid-tulugan",
+    "pronunciation": "シリッド・トゥルガン",
+    "japanese": "寝室",
+    "category": "places"
+  },
+  {
+    "tagalog": "Banyo",
+    "pronunciation": "バニョ",
+    "japanese": "トイレ・風呂",
+    "category": "places"
+  },
+  {
+    "tagalog": "Garahe",
+    "pronunciation": "ガラヘ",
+    "japanese": "ガレージ",
+    "category": "places"
+  },
+  {
+    "tagalog": "Terasa",
+    "pronunciation": "テラサ",
+    "japanese": "テラス",
+    "category": "places"
+  },
+  {
+    "tagalog": "Balkonahe",
+    "pronunciation": "バルコナヘ",
+    "japanese": "バルコニー",
+    "category": "places"
+  },
+  {
+    "tagalog": "Hagdan",
+    "pronunciation": "ハグダン",
+    "japanese": "階段",
+    "category": "places"
+  },
+  {
+    "tagalog": "Pinto",
+    "pronunciation": "ピント",
+    "japanese": "ドア",
+    "category": "places"
+  },
+  {
+    "tagalog": "Bintana",
+    "pronunciation": "ビンタナ",
+    "japanese": "窓",
+    "category": "places"
+  },
+  {
+    "tagalog": "Kisame",
+    "pronunciation": "キサメ",
+    "japanese": "天井",
+    "category": "places"
+  },
+  {
+    "tagalog": "Sahig",
+    "pronunciation": "サヒグ",
+    "japanese": "床",
+    "category": "places"
+  },
+  {
+    "tagalog": "Bakuran",
+    "pronunciation": "バクラン",
+    "japanese": "庭",
+    "category": "places"
+  },
+  {
+    "tagalog": "Libro",
+    "pronunciation": "リブロ",
+    "japanese": "本",
+    "category": "objects"
+  },
+  {
+    "tagalog": "Telepono",
+    "pronunciation": "テレポノ",
+    "japanese": "電話",
+    "category": "objects"
+  },
+  {
+    "tagalog": "Kotse",
+    "pronunciation": "コチェ",
+    "japanese": "車",
+    "category": "objects"
+  },
+  {
+    "tagalog": "Bisikleta",
+    "pronunciation": "ビシクレタ",
+    "japanese": "自転車",
+    "category": "objects"
+  },
+  {
+    "tagalog": "Mesa",
+    "pronunciation": "メサ",
+    "japanese": "机",
+    "category": "objects"
+  },
+  {
+    "tagalog": "Lamesa",
+    "pronunciation": "ラメサ",
+    "japanese": "テーブル",
+    "category": "objects"
+  },
+  {
+    "tagalog": "Upuan",
+    "pronunciation": "ウプアン",
+    "japanese": "椅子",
+    "category": "objects"
+  },
+  {
+    "tagalog": "Kama",
+    "pronunciation": "カマ",
+    "japanese": "ベッド",
+    "category": "objects"
+  },
+  {
+    "tagalog": "Salamin",
+    "pronunciation": "サラミン",
+    "japanese": "鏡",
+    "category": "objects"
+  },
+  {
+    "tagalog": "Relo",
+    "pronunciation": "レロ",
+    "japanese": "時計",
+    "category": "objects"
+  },
+  {
+    "tagalog": "Bag",
+    "pronunciation": "バッグ",
+    "japanese": "かばん",
+    "category": "objects"
+  },
+  {
+    "tagalog": "Sapatos",
+    "pronunciation": "サパトス",
+    "japanese": "靴",
+    "category": "objects"
+  },
+  {
+    "tagalog": "Damit",
+    "pronunciation": "ダミット",
+    "japanese": "服",
+    "category": "objects"
+  },
+  {
+    "tagalog": "Telebisyon",
+    "pronunciation": "テレビション",
+    "japanese": "テレビ",
+    "category": "objects"
+  },
+  {
+    "tagalog": "Kompyuter",
+    "pronunciation": "コンピューター",
+    "japanese": "コンピューター",
+    "category": "objects"
+  },
+  {
+    "tagalog": "Suklay",
+    "pronunciation": "スクライ",
+    "japanese": "くし",
+    "category": "objects"
+  },
+  {
+    "tagalog": "Sipilyo",
+    "pronunciation": "シピリョ",
+    "japanese": "歯ブラシ",
+    "category": "objects"
+  },
+  {
+    "tagalog": "Sabon",
+    "pronunciation": "サボン",
+    "japanese": "石鹸",
+    "category": "objects"
+  },
+  {
+    "tagalog": "Tuwalya",
+    "pronunciation": "トゥワリャ",
+    "japanese": "タオル",
+    "category": "objects"
+  },
+  {
+    "tagalog": "Tsinelas",
+    "pronunciation": "チネラス",
+    "japanese": "スリッパ",
+    "category": "objects"
+  },
+  {
+    "tagalog": "Singsing",
+    "pronunciation": "シンシン",
+    "japanese": "指輪",
+    "category": "objects"
+  },
+  {
+    "tagalog": "Pitaka",
+    "pronunciation": "ピタカ",
+    "japanese": "財布",
+    "category": "objects"
+  },
+  {
+    "tagalog": "Keychain",
+    "pronunciation": "キーチェーン",
+    "japanese": "キーホルダー",
+    "category": "objects"
+  },
+  {
+    "tagalog": "Flashlight",
+    "pronunciation": "フラッシュライト",
+    "japanese": "懐中電灯",
+    "category": "objects"
+  },
+  {
+    "tagalog": "Kandila",
+    "pronunciation": "カンディラ",
+    "japanese": "ろうそく",
+    "category": "objects"
+  },
+  {
+    "tagalog": "Malaki",
+    "pronunciation": "マラキ",
+    "japanese": "大きい",
+    "category": "adjectives"
+  },
+  {
+    "tagalog": "Maliit",
+    "pronunciation": "マリート",
+    "japanese": "小さい",
+    "category": "adjectives"
+  },
+  {
+    "tagalog": "Matangkad",
+    "pronunciation": "マタンカッド",
+    "japanese": "背が高い",
+    "category": "adjectives"
+  },
+  {
+    "tagalog": "Mababa",
+    "pronunciation": "マババ",
+    "japanese": "低い",
+    "category": "adjectives"
+  },
+  {
+    "tagalog": "Maganda",
+    "pronunciation": "マガンダ",
+    "japanese": "美しい",
+    "category": "adjectives"
+  },
+  {
+    "tagalog": "Pangit",
+    "pronunciation": "パンギット",
+    "japanese": "醜い",
+    "category": "adjectives"
+  },
+  {
+    "tagalog": "Mabait",
+    "pronunciation": "マバイット",
+    "japanese": "優しい",
+    "category": "adjectives"
+  },
+  {
+    "tagalog": "Masama",
+    "pronunciation": "マサマ",
+    "japanese": "悪い",
+    "category": "adjectives"
+  },
+  {
+    "tagalog": "Mainit",
+    "pronunciation": "マイニット",
+    "japanese": "暑い",
+    "category": "adjectives"
+  },
+  {
+    "tagalog": "Malamig",
+    "pronunciation": "マラミグ",
+    "japanese": "寒い",
+    "category": "adjectives"
+  },
+  {
+    "tagalog": "Mabilis",
+    "pronunciation": "マビリス",
+    "japanese": "速い",
+    "category": "adjectives"
+  },
+  {
+    "tagalog": "Mabagal",
+    "pronunciation": "マバガル",
+    "japanese": "遅い",
+    "category": "adjectives"
+  },
+  {
+    "tagalog": "Matamis",
+    "pronunciation": "マタミス",
+    "japanese": "甘い",
+    "category": "adjectives"
+  },
+  {
+    "tagalog": "Mapait",
+    "pronunciation": "マパイット",
+    "japanese": "苦い",
+    "category": "adjectives"
+  },
+  {
+    "tagalog": "Maasim",
+    "pronunciation": "マアシム",
+    "japanese": "酸っぱい",
+    "category": "adjectives"
+  },
+  {
+    "tagalog": "Maalat",
+    "pronunciation": "マアラット",
+    "japanese": "しょっぱい",
+    "category": "adjectives"
+  },
+  {
+    "tagalog": "Masarap",
+    "pronunciation": "マサラップ",
+    "japanese": "おいしい",
+    "category": "adjectives"
+  },
+  {
+    "tagalog": "Presko",
+    "pronunciation": "プレスコ",
+    "japanese": "新鮮な",
+    "category": "adjectives"
+  },
+  {
+    "tagalog": "Luma",
+    "pronunciation": "ルマ",
+    "japanese": "古い",
+    "category": "adjectives"
+  },
+  {
+    "tagalog": "Bago",
+    "pronunciation": "バゴ",
+    "japanese": "新しい",
+    "category": "adjectives"
+  },
+  {
+    "tagalog": "Mahirap",
+    "pronunciation": "マヒラップ",
+    "japanese": "難しい",
+    "category": "adjectives"
+  },
+  {
+    "tagalog": "Madali",
+    "pronunciation": "マダリ",
+    "japanese": "簡単な",
+    "category": "adjectives"
+  },
+  {
+    "tagalog": "Malawak",
+    "pronunciation": "マラワク",
+    "japanese": "広い",
+    "category": "adjectives"
+  },
+  {
+    "tagalog": "Makipot",
+    "pronunciation": "マキポット",
+    "japanese": "狭い",
+    "category": "adjectives"
+  },
+  {
+    "tagalog": "Mataas",
+    "pronunciation": "マタアス",
+    "japanese": "高い",
+    "category": "adjectives"
+  },
+  {
+    "tagalog": "Mahaba",
+    "pronunciation": "マハバ",
+    "japanese": "長い",
+    "category": "adjectives"
+  },
+  {
+    "tagalog": "Maikli",
+    "pronunciation": "マイクリ",
+    "japanese": "短い",
+    "category": "adjectives"
+  },
+  {
+    "tagalog": "Mataba",
+    "pronunciation": "マタバ",
+    "japanese": "太い",
+    "category": "adjectives"
+  },
+  {
+    "tagalog": "Manipis",
+    "pronunciation": "マニピス",
+    "japanese": "薄い",
+    "category": "adjectives"
+  },
+  {
+    "tagalog": "Mabigat",
+    "pronunciation": "マビガット",
+    "japanese": "重い",
+    "category": "adjectives"
+  },
+  {
+    "tagalog": "Magaan",
+    "pronunciation": "マガアン",
+    "japanese": "軽い",
+    "category": "adjectives"
+  },
+  {
+    "tagalog": "Matibay",
+    "pronunciation": "マティバイ",
+    "japanese": "丈夫な",
+    "category": "adjectives"
+  },
+  {
+    "tagalog": "Mahina",
+    "pronunciation": "マヒナ",
+    "japanese": "弱い",
+    "category": "adjectives"
+  },
+  {
+    "tagalog": "Tuyo",
+    "pronunciation": "トゥヨ",
+    "japanese": "乾いた",
+    "category": "adjectives"
+  },
+  {
+    "tagalog": "Basa",
+    "pronunciation": "バサ",
+    "japanese": "濡れた",
+    "category": "adjectives"
+  },
+  {
+    "tagalog": "Bata",
+    "pronunciation": "バタ",
+    "japanese": "若い",
+    "category": "adjectives"
+  },
+  {
+    "tagalog": "Matanda",
+    "pronunciation": "マタンダ",
+    "japanese": "年老いた",
+    "category": "adjectives"
+  },
+  {
+    "tagalog": "Payat",
+    "pronunciation": "パヤット",
+    "japanese": "痩せた",
+    "category": "adjectives"
+  },
+  {
+    "tagalog": "Sakto",
+    "pronunciation": "サクト",
+    "japanese": "ちょうど良い",
+    "category": "adjectives"
+  },
+  {
+    "tagalog": "Sobra",
+    "pronunciation": "ソブラ",
+    "japanese": "過剰な",
+    "category": "adjectives"
+  },
+  {
+    "tagalog": "Kulang",
+    "pronunciation": "クラン",
+    "japanese": "不足している",
+    "category": "adjectives"
+  },
+  {
+    "tagalog": "Matalino",
+    "pronunciation": "マタリノ",
+    "japanese": "賢い",
+    "category": "adjectives"
+  },
+  {
+    "tagalog": "Tanga",
+    "pronunciation": "タンガ",
+    "japanese": "ばかな",
+    "category": "adjectives"
+  },
+  {
+    "tagalog": "Matapang",
+    "pronunciation": "マタパン",
+    "japanese": "勇敢な",
+    "category": "adjectives"
+  },
+  {
+    "tagalog": "Duwag",
+    "pronunciation": "ドゥワグ",
+    "japanese": "臆病な",
+    "category": "adjectives"
+  },
+  {
+    "tagalog": "Masipag",
+    "pronunciation": "マシパグ",
+    "japanese": "勤勉な",
+    "category": "adjectives"
+  },
+  {
+    "tagalog": "Tamad",
+    "pronunciation": "タマッド",
+    "japanese": "怠惰な",
+    "category": "adjectives"
+  },
+  {
+    "tagalog": "Tahimik",
+    "pronunciation": "タヒミク",
+    "japanese": "静かな",
+    "category": "adjectives"
+  },
+  {
+    "tagalog": "Maingay",
+    "pronunciation": "マインガイ",
+    "japanese": "騒がしい",
+    "category": "adjectives"
+  },
+  {
+    "tagalog": "Malinis",
+    "pronunciation": "マリニス",
+    "japanese": "清潔な",
+    "category": "adjectives"
   }
 ]
